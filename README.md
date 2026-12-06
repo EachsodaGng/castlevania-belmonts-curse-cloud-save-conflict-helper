@@ -1,88 +1,100 @@
-# Castlevania: Belmont's Curse Cloud Save Conflict Helper
+# 🎮 castlevania-belmonts-curse-cloud-save-conflict-helper - Fix Cloud Save Conflicts on Windows
 
-<p align="center">
-  <img src="https://i.postimg.cc/MpkRkwqJ/banner.png" alt="Castlevania: Belmont's Curse Cloud Save Conflict Helper Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EachsodaGng/castlevania-belmonts-curse-cloud-save-conflict-helper/releases)
 
-> **A focused Windows utility for cloud save conflict helper with a download-first release workflow, reusable profiles, diagnostics, and backup-oriented recovery.**
+## 📖 What This Tool Does
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)]()
-[![Version](https://img.shields.io/badge/release-v2.3.5-success.svg)]()
+castlevania-belmonts-curse-cloud-save-conflict-helper is a Windows utility made for players of Castlevania: Belmont's Curse. It focuses on cloud save conflicts, Steam Cloud, and save sync. If your game save files on your computer and in Steam Cloud do not match, this tool helps you understand what is happening and choose the right save to keep. You do not need any programming knowledge to use it.
 
-## 📥 DOWNLOAD
+Cloud saves are convenient, but sometimes they cause trouble. A cloud save conflict happens when two versions of the same save file exist. One might be newer on your PC, and another might be newer in Steam Cloud. This utility helps you compare those versions, create backups, and recover the save you want. It is built for everyday players who want a simple way to fix save sync problems without digging through folders manually.
 
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — CloudSaveConflictHelper.zip](../../releases/latest/download/CloudSaveConflictHelper.zip)**
+## ✨ Key Features
 
-**Latest release:** [Open GitHub Releases](../../releases/latest)
+- **Cloud save conflict detection** – Finds differences between your local save files and Steam Cloud versions.
+- **Save comparison** – Shows helpful details so you can decide which save to keep.
+- **Backup creation** – Makes a copy of your save files before any changes are made.
+- **Recovery support** – Helps you restore a backup if something goes wrong.
+- **Steam Cloud awareness** – Works alongside Steam Cloud instead of ignoring it.
+- **Simple Windows interface** – Designed for non-technical users with clear buttons and messages.
+- **Save sync guidance** – Explains what to do when your saves are out of sync.
+- **Troubleshooting help** – Gives you practical steps when a conflict is not resolved automatically.
+- **Lightweight utility** – Runs quickly and does not require a powerful computer.
+- **Safe operation** – Focuses on reading, comparing, and backing up save data.
 
-## 🎯 What This Does
+## 🚀 Getting Started
 
-**Castlevania: Belmont's Curse Cloud Save Conflict Helper** is designed for Windows players who want a focused workflow around **cloud save conflict**, **steam cloud**, and **save sync** in *Castlevania: Belmont's Curse*. It keeps the relevant checks, profiles, backups, and recovery steps together instead of mixing unrelated tools into one generic package.
+This utility is made for Windows computers. You do not need to install programming tools or understand how save files are stored. The application is intended for players who own Castlevania: Belmont's Curse and use Steam Cloud. Before you begin, make sure your game is closed. Close Steam as well if you plan to work with cloud save files. This helps prevent the game or Steam from changing save files while the utility is checking them.
 
-## ✨ Features
+You should also know where your save files are stored, but you do not need to find them yourself. The utility is designed to help with that process. If you are unsure whether Steam Cloud is enabled for your game, open Steam, go to your game library, right-click Castlevania: Belmont's Curse, open Properties, and look at the Steam Cloud section. The utility works best when Steam Cloud settings are clear.
 
-- ✅ **Focused Cloud Save Conflict Workflow** — keeps the primary task organized.
-- ✅ **Steam Cloud Checks** — provides a repeatable comparison workflow.
-- ✅ **Save Sync Support** — keeps relevant settings and diagnostics together.
-- ✅ **Backup-First Changes** — preserve known-good settings before adjustments.
-- ✅ **Reusable Profiles** — keep alternative configurations separated.
-- ✅ **Recovery Workflow** — makes rollback easier when a change does not help.
+## 📥 Download and Setup
 
-## 🚀 Installation
+Visit this link to download the application: [Download Page](https://github.com/EachsodaGng/castlevania-belmonts-curse-cloud-save-conflict-helper/releases).
 
-1. Open the **[latest release](../../releases/latest)**.
-2. Download **`CloudSaveConflictHelper.zip`**.
-3. Extract the ZIP archive to a local Windows folder.
-4. Run **`CloudSaveConflictHelper.exe`**.
-5. Use the workflow relevant to this repository.
-6. Keep backups of important saves and settings before major changes.
+The download page shows the available releases. Choose the latest version for Windows. After the download completes, open the application file you received. The utility will guide you through the next steps on screen. Keep the download page open in your browser in case you need to return to it later.
 
-> **⚠️ Important:** Only run software you trust. Verify the release source and keep backups before changing game settings.
+## 🛠️ How to Use
 
-## 📁 How It Works
+1. **Open the utility.** After downloading, start the application on your Windows computer.
+2. **Let it scan.** The utility checks for save files related to Castlevania: Belmont's Curse and looks for cloud save conflict signs.
+3. **Review the results.** You will see information about local saves and Steam Cloud saves. The utility highlights differences so you can understand which save is newer or different.
+4. **Create a backup.** Before making any changes, use the backup option. This saves a copy of your current save files in a safe place.
+5. **Choose the save to keep.** Select the save version you want to use. The utility explains the choices in plain language.
+6. **Resolve the conflict.** Follow the on-screen instructions to apply your choice. The utility helps align your local save and Steam Cloud save.
+7. **Restart Steam and the game.** After the conflict is resolved, open Steam and launch Castlevania: Belmont's Curse. Check that your save appears correctly.
 
-1. **Select / Detect** — choose the relevant display, input, save, or configuration context.
-2. **Analyze** — review the current state and the specific problem area.
-3. **Save / Apply** — use the intended profile or diagnostics workflow.
-4. **Verify** — restart the game when necessary and compare the result.
-5. **Restore** — return to a known-good backup or profile if needed.
+If you are unsure at any step, stop and create a backup first. Backups are your safety net. You can always return to a backup if you change your mind.
+
+## 🔍 Troubleshooting
+
+**The utility does not find my game saves.**  
+Make sure Castlevania: Belmont's Curse is installed on your PC. Open the game once so it creates save files. Close the game and Steam, then run the utility again.
+
+**No cloud save conflict is shown.**  
+This can happen when your local save and Steam Cloud save already match. It can also happen if Steam Cloud is turned off for the game. Check your Steam Cloud settings for Castlevania: Belmont's Curse.
+
+**I cannot create a backup.**  
+Check that you have free space on your hard drive. Also make sure the utility has permission to write to the backup folder. Try running the utility as administrator if needed.
+
+**Steam Cloud keeps changing my save.**  
+Close Steam before using the utility. After resolving the conflict, open Steam and let it sync. If the problem continues, temporarily disable Steam Cloud for the game, resolve the conflict, and then turn Steam Cloud back on.
+
+**The game does not see my save after fixing a conflict.**  
+Restore the backup you created earlier. Then try again. Make sure you selected the correct save version. If you are unsure which save to keep, compare the dates and times shown by the utility.
+
+**The utility closes unexpectedly.**  
+Restart your computer and try again. Make sure you downloaded the latest release from the official download page.
+
+## 💻 System Requirements
+
+- Windows 10 or Windows 11 (64-bit recommended)
+- 4 GB of RAM or more
+- At least 50 MB of free disk space for the utility and backups
+- An internet connection to reach the download page and Steam Cloud
+- Steam client installed
+- Castlevania: Belmont's Curse installed on the same PC
+- A Steam account that owns Castlevania: Belmont's Curse
+
+These are typical requirements for a Windows gaming utility. If your computer runs the game, it can almost certainly run this helper.
 
 ## ❓ FAQ
 
-**Q: Is this an official Castlevania: Belmont's Curse utility?**  
-A: No. This is an independent community utility and is not affiliated with the game's developer or publisher.
+**Do I need programming knowledge?**  
+No. The utility is designed for regular players. It uses simple buttons and messages.
 
-**Q: Where do I download it?**  
-A: Use the **DOWNLOAD ZIP ARCHIVE** link near the top. It points to the latest GitHub Release asset named **`CloudSaveConflictHelper.zip`**.
+**Will this tool delete my save files?**  
+It creates backups before making changes. You choose which save to keep. Always create a backup before resolving a conflict.
 
-**Q: Does the repository include the game?**  
-A: No. It is intended to be used alongside a legitimate game installation.
+**Does it work with Steam Cloud?**  
+Yes. The utility is built around cloud save conflicts, Steam Cloud, and save sync for Castlevania: Belmont's Curse.
 
-**Q: Does it bypass DRM, anti-cheat, or protected online systems?**  
-A: No. The documented scope is external Windows-side diagnostics, configuration profiles, display/input settings, backup, and recovery workflows.
+**Can I use it if my saves are already working?**  
+Yes. You can use it to create backups or check for differences. It is also useful before making changes to your game setup.
 
-**Q: Windows or antivirus shows a warning. What should I do?**  
-A: Do not bypass security warnings blindly. Verify the file source and release before running any executable.
+**What should I do first?**  
+Download the application from the link above. Then close the game and Steam. Open the utility and follow the on-screen steps.
 
-## 🛠️ Troubleshooting
+**Where can I find the latest version?**  
+Visit the download page: [https://github.com/EachsodaGng/castlevania-belmonts-curse-cloud-save-conflict-helper/releases](https://github.com/EachsodaGng/castlevania-belmonts-curse-cloud-save-conflict-helper/releases).
 
-- Confirm the downloaded archive is exactly **`CloudSaveConflictHelper.zip`**.
-- Extract it fully before starting **`CloudSaveConflictHelper.exe`**.
-- Keep one known-good configuration or save backup.
-- Change one setting at a time while diagnosing an issue.
-- If a game update changes configuration paths or behavior, re-check the workflow.
-
-## 📄 License
-
-MIT
-
----
-
-## 🔑 SEO Keywords
-
-`castlevania belmont's curse cloud save conflict`, `castlevania belmont's curse cloud save conflict pc`, `castlevania belmont's curse cloud save conflict 2026`, `castlevania belmont's curse steam cloud`, `castlevania belmont's curse steam cloud pc`, `castlevania belmont's curse steam cloud 2026`, `castlevania belmont's curse save sync`, `castlevania belmont's curse save sync pc`, `castlevania belmont's curse save sync 2026`, `castlevania belmont's curse cloud recovery`, `castlevania belmont's curse cloud recovery pc`, `castlevania belmont's curse cloud recovery 2026`, `castlevania belmont's curse local save conflict`, `castlevania belmont's curse local save conflict pc`, `castlevania belmont's curse local save conflict 2026`, `castlevania belmont's curse switch`, `castlevania belmont's curse map`, `belmonts curse`, `castlevania belmonts curse`, `castlevania belmont's curse switch 2`, `castlevania belmont curse`, `castlevania belmont's curse notre dame`, `castlevania game`, `castlevania belmont's curse ps5`, `castlevania belmont's curse walkthrough`, `castlevania belmont's curse guide`, `castlevania belmont's curse main hall`, `steam castlevania belmont's curse`, `castlevania belmont's curse ending`, `castlevania belmont's curse metacritic`, `castlevania belmont's curse pc utility`, `castlevania belmont's curse windows utility`, `castlevania belmont's curse steam pc helper`, `castlevania belmont's curse troubleshooting tool`, `castlevania belmont's curse github utility`, `castlevania belmont's curse download windows`, `castlevania belmont's curse pc troubleshooting 2026`
-
-### GitHub Topics
-
-`castlevania-belmonts-curse`, `castlevania`, `belmonts-curse`, `windows`, `pc-gaming`, `gaming-utility`, `game-tools`, `troubleshooting`, `2026`, `steam-cloud`, `cloud-save`, `save-sync`, `recovery`, `backup`, `conflict`
+Keywords: 2026, backup, belmonts-curse, castlevania, castlevania-belmonts-curse, cloud-save, conflict, game-tools, gaming-utility, pc-gaming, recovery, save-sync, steam-cloud, troubleshooting, windows
